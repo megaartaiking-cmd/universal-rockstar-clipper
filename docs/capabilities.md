@@ -1,6 +1,6 @@
 # Capabilities and fallbacks
 
-Agent Clips is designed to degrade gracefully. The full pipeline uses a
+Universal Rockstar Clipper is designed to degrade gracefully. The full pipeline uses a
 transcript + audio energy + ffmpeg, but every missing piece has a fallback
 that still produces a useful, honest clip plan. Never fake a missing
 capability — say what was skipped and what that means for confidence.
@@ -23,7 +23,7 @@ In order of preference:
 1. **Export captions** from the platform/editor (YouTube Studio, Premiere,
    CapCut, Descript, etc.) as SRT/VTT — usually one menu click.
 2. **Transcribe locally** with any speech-to-text tool the user already
-   has, exporting SRT/VTT/JSON segments. Agent Clips does not bundle a
+   has, exporting SRT/VTT/JSON segments. Universal Rockstar Clipper does not bundle a
    transcriber, to stay dependency-free and offline.
 3. **Audio-only planning:** run the CLI with just `--wav` or `--energy`.
    You get ranked loud moments and clip ranges, but hooks will be generic

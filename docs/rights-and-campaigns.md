@@ -2,7 +2,7 @@
 
 Clipping tools make cutting easy. They do not make it legal, allowed by a
 platform, or eligible for a campaign payout. This page is the checklist
-Agent Clips expects you (and your agent) to run before publishing.
+Universal Rockstar Clipper expects you (and your agent) to run before publishing.
 
 > Not legal advice. Copyright, publicity rights, music licensing, and
 > platform policy vary by country and change over time. When real money or
