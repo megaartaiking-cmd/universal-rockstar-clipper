@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Generated clip work (keep plans you want to share; ignore renders)
+clips/
+*.mp4
+*.mov
+*.mkv
+render.sh
+
+# Local media and transcripts you are working on
+*.wav
+*.mp3
+*.srt
+!examples/*.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
