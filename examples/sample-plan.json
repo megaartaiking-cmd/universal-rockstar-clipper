@@ -1,0 +1,106 @@
+{
+  "tool": "agent-clips",
+  "version": "1.0.0",
+  "source": "sample-source.mp4",
+  "aspect_ratio": "9:16",
+  "rights_reminder": "Rights check before publishing: only post clips you own, have written permission for, or that a campaign/licence explicitly allows — and then follow that campaign's rules (platform, tags, disclosures, minimums, no reposting/botting) exactly. Scores here are heuristics; no views or earnings are guaranteed.",
+  "clips": [
+    {
+      "id": "clip-01",
+      "rank": 1,
+      "start": 230.25,
+      "end": 275.25,
+      "duration": 45.0,
+      "peak_time": 246.0,
+      "score": 7.7,
+      "hook": "Wow no way that actually worked first time incredible!",
+      "caption": "Wow no way that actually worked first time incredible!",
+      "title_options": [
+        "Wow no way that actually worked first time incredible!",
+        "04:06 — Wow no way that actually worked first time incredible!",
+        "The moment everyone will replay: Wow no way that actually worked first time incredible!"
+      ],
+      "hashtags": [
+        "#actually",
+        "#first",
+        "#incredible",
+        "#time",
+        "#way"
+      ],
+      "reasons": [
+        "excitement: wow, incredible, no way",
+        "insight: actually",
+        "exclamation / raised energy in delivery",
+        "audio energy peak (score 3.0)"
+      ],
+      "transcript_excerpt": "Wow no way that actually worked first time incredible!",
+      "start_timecode": "00:03:50.250",
+      "end_timecode": "00:04:35.250",
+      "peak_timecode": "00:04:06.000"
+    },
+    {
+      "id": "clip-02",
+      "rank": 3,
+      "start": 443.25,
+      "end": 488.25,
+      "duration": 45.0,
+      "peak_time": 459.0,
+      "score": 5.707,
+      "hook": "Haha I did not expect that answer at all",
+      "caption": "Haha I did not expect that answer at all.",
+      "title_options": [
+        "Haha I did not expect that answer at all",
+        "07:39 — Haha I did not expect that answer at all",
+        "The moment everyone will replay: Haha I did not expect that answer at all"
+      ],
+      "hashtags": [
+        "#answer",
+        "#expect",
+        "#haha",
+        "#not"
+      ],
+      "reasons": [
+        "payoff: answer",
+        "laughter: haha",
+        "audio energy peak (score 2.8)"
+      ],
+      "transcript_excerpt": "Haha I did not expect that answer at all",
+      "start_timecode": "00:07:23.250",
+      "end_timecode": "00:08:08.250",
+      "peak_timecode": "00:07:39.000"
+    },
+    {
+      "id": "clip-03",
+      "rank": 2,
+      "start": 508.25,
+      "end": 553.25,
+      "duration": 45.0,
+      "peak_time": 524.0,
+      "score": 7.298,
+      "hook": "Finally after all that work we reached the goal!",
+      "caption": "Finally after all that work we reached the goal!",
+      "title_options": [
+        "Finally after all that work we reached the goal!",
+        "08:44 — Finally after all that work we reached the goal!",
+        "The moment everyone will replay: Finally after all that work we reached the goal!"
+      ],
+      "hashtags": [
+        "#after",
+        "#finally",
+        "#goal",
+        "#reached",
+        "#work"
+      ],
+      "reasons": [
+        "excitement: finally",
+        "payoff: goal",
+        "exclamation / raised energy in delivery",
+        "audio energy peak (score 3.6)"
+      ],
+      "transcript_excerpt": "Finally after all that work we reached the goal!",
+      "start_timecode": "00:08:28.250",
+      "end_timecode": "00:09:13.250",
+      "peak_timecode": "00:08:44.000"
+    }
+  ]
+}
