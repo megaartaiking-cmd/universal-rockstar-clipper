@@ -1,10 +1,10 @@
 ---
-name: agent-clips
+name: universal-rockstar-clipper
 description: Find highlight moments in any stream, podcast, match, lesson, or long video and plan honest 9:16 clips (start/end/hook/caption/titles) with JSON/Markdown export and ffmpeg render commands. Use when a user asks to clip, cut shorts/reels from, find viral/best moments in, or repurpose long-form video or audio they have rights to.
 license: MIT
 ---
 
-# Agent Clips
+# Universal Rockstar Clipper
 
 Universal clipping workflow for any AI agent and any kind of long video:
 gaming streams, podcasts, interviews, sports, lessons, webinars, talks,
@@ -48,14 +48,14 @@ export captions from their editor.
    permission, or campaign name + rules). Record it in your reply/plan.
 2. **Analyze** the material:
    ```bash
-   python3 scripts/agent_clips.py analyze \
+   python3 scripts/universal_rockstar_clipper.py analyze \
      --transcript captions.srt --wav audio.wav --top 10 --out highlights.json
    ```
    (`--energy energy.csv` can replace or supplement `--wav`.)
 3. **Plan** clips, choosing count/duration from the user's goal and the
    playbook:
    ```bash
-   python3 scripts/agent_clips.py plan \
+   python3 scripts/universal_rockstar_clipper.py plan \
      --transcript captions.srt --wav audio.wav \
      --count 5 --duration 45 \
      --source source.mp4 --source-duration <seconds> \
@@ -81,13 +81,13 @@ export captions from their editor.
 ## CLI reference
 
 ```text
-agent_clips.py analyze --transcript T [--energy E] [--wav W] [--top N] [--out highlights.json]
-agent_clips.py plan    --transcript T [--energy E] [--wav W] --count N --duration S
+universal_rockstar_clipper.py analyze --transcript T [--energy E] [--wav W] [--top N] [--out highlights.json]
+universal_rockstar_clipper.py plan    --transcript T [--energy E] [--wav W] --count N --duration S
                        [--min-duration S] [--max-duration S]
                        [--source VIDEO] [--source-duration S]
                        [--out plan.json] [--md plan.md]
                        [--ffmpeg-out render.sh] [--style blur|crop|fit]
-agent_clips.py ffmpeg  --plan plan.json --source VIDEO
+universal_rockstar_clipper.py ffmpeg  --plan plan.json --source VIDEO
                        [--style blur|crop|fit] [--subtitles caps.srt] [--out render.sh]
 ```
 

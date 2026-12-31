@@ -1,18 +1,18 @@
-# Agent Clips
+# Universal Rockstar Clipper
 
 **Turn any long video into a short-clip plan — with any AI agent.**
 
-Agent Clips is an original, agent-agnostic toolkit for finding the strongest
+Universal Rockstar Clipper is an original, agent-agnostic toolkit for finding the strongest
 moments in a stream, podcast, match, lesson, talk, interview, or any other
 long recording, and planning vertical (9:16) clips around them. It is not
 tied to one game, one creator, one platform, or one AI product: if your
-agent can read Markdown and run Python, it can use Agent Clips.
+agent can read Markdown and run Python, it can use Universal Rockstar Clipper.
 
 It ships as:
 
 - a **skill** ([`SKILL.md`](SKILL.md)) any agent can load,
 - **agent instructions** ([`AGENTS.md`](AGENTS.md)) for coding agents,
-- a **standard-library-only Python CLI** ([`scripts/agent_clips.py`](scripts/agent_clips.py))
+- a **standard-library-only Python CLI** ([`scripts/universal_rockstar_clipper.py`](scripts/universal_rockstar_clipper.py))
   — no installs, no API keys, no network calls,
 - **playbooks** for gaming, podcasts, sports, and business content,
 - honest **rights and campaign rules** (below) baked into every export.
@@ -37,16 +37,16 @@ It ships as:
 ## Quick start
 
 ```bash
-git clone https://github.com/megaartaiking-cmd/agent-clips.git
-cd agent-clips
+git clone https://github.com/megaartaiking-cmd/universal-rockstar-clipper.git
+cd universal-rockstar-clipper
 
 # 1. See the strongest moments in the bundled example
-python3 scripts/agent_clips.py analyze \
+python3 scripts/universal_rockstar_clipper.py analyze \
   --transcript examples/sample-transcript.csv \
   --energy examples/sample-energy.csv
 
 # 2. Plan 3 clips and export JSON + Markdown + ffmpeg commands
-python3 scripts/agent_clips.py plan \
+python3 scripts/universal_rockstar_clipper.py plan \
   --transcript examples/sample-transcript.csv \
   --energy examples/sample-energy.csv \
   --count 3 --duration 45 \
@@ -62,7 +62,7 @@ your editor or transcription tool), an energy CSV (`time,energy`), or a
 WAV of the audio track:
 
 ```bash
-python3 scripts/agent_clips.py plan --transcript captions.srt --wav audio.wav --count 5
+python3 scripts/universal_rockstar_clipper.py plan --transcript captions.srt --wav audio.wav --count 5
 ```
 
 ## Using it with your AI agent
@@ -76,7 +76,7 @@ capability — no shell, no ffmpeg, no transcript — is in
 
 Example prompts:
 
-- "Use Agent Clips on my podcast transcript and plan 5 clips under 60s."
+- "Use Universal Rockstar Clipper on my podcast transcript and plan 5 clips under 60s."
 - "Score this match commentary SRT plus the WAV, rank the top 10 moments."
 - "Make a clip plan for this lesson, hooks must be accurate, no clickbait."
 
@@ -116,7 +116,7 @@ checklist so the check happens at publish time, not just in this README.
 ## Repository layout
 
 ```text
-agent-clips/
+universal-rockstar-clipper/
 ├── README.md                  # this file
 ├── SKILL.md                   # loadable skill for any AI agent
 ├── AGENTS.md                  # instructions for coding agents
@@ -127,16 +127,16 @@ agent-clips/
 │   ├── capabilities.md        # capability matrix + fallbacks
 │   └── rights-and-campaigns.md
 ├── playbooks/                 # gaming, podcast, sports, business
-├── scripts/agent_clips.py     # stdlib-only CLI (analyze / plan / ffmpeg)
+├── scripts/universal_rockstar_clipper.py     # stdlib-only CLI (analyze / plan / ffmpeg)
 ├── examples/                  # sample transcript + energy CSV
-└── tests/test_agent_clips.py  # unittest suite
+└── tests/test_universal_rockstar_clipper.py  # unittest suite
 ```
 
 ## Development
 
 ```bash
 python3 -m unittest discover -s tests -v   # 27 tests, stdlib only
-python3 scripts/agent_clips.py --help
+python3 scripts/universal_rockstar_clipper.py --help
 ```
 
 Contributions welcome — see [`CONTRIBUTING.md`](CONTRIBUTING.md). Please

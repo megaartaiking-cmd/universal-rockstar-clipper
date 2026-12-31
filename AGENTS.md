@@ -1,7 +1,7 @@
-# AGENTS.md — Agent Clips
+# AGENTS.md — Universal Rockstar Clipper
 
 Instructions for AI coding agents working in this repository. For using
-Agent Clips as a clipping skill (rather than developing it), read
+Universal Rockstar Clipper as a clipping skill (rather than developing it), read
 [`SKILL.md`](SKILL.md) instead.
 
 ## What this repo is
@@ -32,8 +32,8 @@ dependency-free (Python standard library only).
 ## Layout
 
 ```text
-scripts/agent_clips.py   # the whole CLI: load, score, plan, export, ffmpeg-gen
-tests/test_agent_clips.py
+scripts/universal_rockstar_clipper.py   # the whole CLI: load, score, plan, export, ffmpeg-gen
+tests/test_universal_rockstar_clipper.py
 docs/                    # INSTALL.md, capabilities.md, rights-and-campaigns.md
 playbooks/               # gaming.md, podcast.md, sports.md, business.md
 examples/                # sample-transcript.csv, sample-energy.csv
@@ -63,7 +63,7 @@ README.md
 
 ```bash
 python3 -m unittest discover -s tests -v
-python3 scripts/agent_clips.py plan \
+python3 scripts/universal_rockstar_clipper.py plan \
   --transcript examples/sample-transcript.csv \
   --energy examples/sample-energy.csv \
   --count 3 --source demo.mp4 --source-duration 600 \
