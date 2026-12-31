@@ -2,7 +2,7 @@
 
 ## Scope
 
-Agent Clips is an offline, standard-library-only Python CLI plus Markdown
+Universal Rockstar Clipper is an offline, standard-library-only Python CLI plus Markdown
 docs. It makes no network calls, needs no API keys or credentials, does not
 download media, and does not execute the ffmpeg commands it generates —
 you review and run those yourself.

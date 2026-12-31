@@ -1,4 +1,4 @@
-# Contributing to Agent Clips
+# Contributing to Universal Rockstar Clipper
 
 Thanks for helping make clipping work for every agent and every kind of
 video — honestly.
@@ -16,8 +16,8 @@ video — honestly.
 ## Development
 
 ```bash
-git clone https://github.com/megaartaiking-cmd/agent-clips.git
-cd agent-clips
+git clone https://github.com/megaartaiking-cmd/universal-rockstar-clipper.git
+cd universal-rockstar-clipper
 python3 -m unittest discover -s tests -v
 ```
 
