@@ -29,7 +29,7 @@ in the episode", claims that need caveats the clip cuts off.
 ## Planning settings
 
 ```bash
-python3 scripts/agent_clips.py plan \
+python3 scripts/universal_rockstar_clipper.py plan \
   --transcript episode.srt --wav episode.wav \
   --count 5 --duration 50 --min-duration 25 --max-duration 75
 ```

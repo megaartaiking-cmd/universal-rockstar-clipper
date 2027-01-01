@@ -30,7 +30,7 @@ text is unreadable at phone size.
 ## Planning settings
 
 ```bash
-python3 scripts/agent_clips.py plan \
+python3 scripts/universal_rockstar_clipper.py plan \
   --transcript lesson.srt --energy lesson-energy.csv \
   --count 5 --duration 50 --min-duration 25 --max-duration 75
 ```

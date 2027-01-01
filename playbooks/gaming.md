@@ -31,7 +31,7 @@ well with the full HUD and chat history.
 ## Planning settings
 
 ```bash
-python3 scripts/agent_clips.py plan \
+python3 scripts/universal_rockstar_clipper.py plan \
   --transcript stream-captions.srt --wav stream-audio.wav \
   --count 5 --duration 35 --min-duration 15 --max-duration 60
 ```

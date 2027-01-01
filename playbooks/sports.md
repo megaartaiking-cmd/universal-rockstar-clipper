@@ -35,7 +35,7 @@ match context, anything whose appeal is an injury or a humiliated athlete.
 ## Planning settings
 
 ```bash
-python3 scripts/agent_clips.py plan \
+python3 scripts/universal_rockstar_clipper.py plan \
   --transcript commentary.srt --wav broadcast-audio.wav \
   --count 5 --duration 35 --min-duration 15 --max-duration 60
 ```
