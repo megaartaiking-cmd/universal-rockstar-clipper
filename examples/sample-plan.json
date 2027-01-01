@@ -1,5 +1,5 @@
 {
-  "tool": "agent-clips",
+  "tool": "universal-rockstar-clipper",
   "version": "1.0.0",
   "source": "sample-source.mp4",
   "aspect_ratio": "9:16",
